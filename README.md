@@ -1,16 +1,83 @@
-## Hi there 👋
+# 👋 Hi, I'm Greg Lamar
 
-<!--
-**LamarSoftDev/LamarSoftDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer • IT Support Specialist • Founder of Lamar's Tech Repair & Services
 
-Here are some ideas to get you started:
+Based in Statesboro, Georgia, I build software solutions, enterprise infrastructure, automation tools, and self-hosted systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About Me
+
+I'm a Software Engineering graduate student with experience in:
+
+- Software Development
+- Linux Administration
+- Enterprise Infrastructure
+- DevOps & Automation
+- IT Support Operations
+- Virtualization & Containerization
+
+I enjoy designing solutions that combine software engineering with real-world IT operations.
+
+---
+
+## Featured Projects
+
+### ⚽ FootStat Pro
+Full-stack football analytics and scouting platform with AI-powered player evaluation.
+
+### 🖥 Enterprise Home Lab Platform
+Self-hosted infrastructure featuring Docker, Grafana, Prometheus, Gitea, Authentik, and automated monitoring.
+
+### 🔒 Linux Security Lab
+Enterprise Linux and Windows Server environment for security testing, observability, and systems administration.
+
+### 👔 AI Wardrobe Stylist
+AI-powered recommendation platform built with Python, Streamlit, and SQLite.
+
+### 📊 Inventory Analytics Engine
+Custom inventory reporting and analytics solution using Python and MySQL.
+
+---
+
+## Technologies
+
+**Languages**
+
+Python • Java • JavaScript • C# • C++ • SQL • Bash • PowerShell
+
+**Infrastructure**
+
+Linux • Docker • Portainer • Nginx • Tailscale • Pi-hole
+
+**Monitoring**
+
+Grafana • Prometheus • Uptime Kuma
+
+**Databases**
+
+MariaDB • MySQL • SQLite
+
+**Cloud & Identity**
+
+AWS • Google Cloud • Azure Entra • Active Directory • LDAP
+
+---
+
+## Certifications
+
+- Microsoft IT Support Professional Certificate
+- Microsoft Cybersecurity Professional Certificate
+- IBM Full Stack Developer Certificate
+- PCEP – Certified Associate in Python Programming
+- Oracle Certified Professional Certification
+
+---
+
+## Connect
+
+📍 Statesboro, Georgia
+
+💼 LinkedIn: linkedin.com/in/lamarjr11
+
+📧 lamar.softdev@gmail.com
