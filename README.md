@@ -23,16 +23,22 @@ I enjoy designing solutions that combine software engineering with real-world IT
 
 ## Featured Projects
 
-### ⚽ FootStat Pro
+### 🎫 [Live Ticket Viewer](https://github.com/LamarSoftDev/live-ticket-viewer)
+Real-time ServiceNow support ticket queue dashboard built with Python, Flask, Waitress, and asynchronous JavaScript polling for zero-reload status and priority tracking.
+
+### ⚽ [FootStat Pro](https://github.com/LamarSoftDev/footstat-pro)
 Full-stack football analytics and scouting platform with AI-powered player evaluation.
 
-### 🖥 Enterprise Home Lab Platform
+### 🖥 [Enterprise Home Lab Platform](https://github.com/LamarSoftDev/enterprise-homelab-infrastructure)
 Self-hosted infrastructure featuring Docker, Grafana, Prometheus, Gitea, Authentik, and automated monitoring.
+
+### ⚙️ [PC Automation Command Center](https://github.com/LamarSoftDev/pc-automation-command-center)
+Multi-threaded Java Swing desktop GUI orchestrating modular Python system-health and automation scripts into a standalone executable.
 
 ### 🔒 Linux Security Lab
 Enterprise Linux and Windows Server environment for security testing, observability, and systems administration.
 
-### 👔 AI Wardrobe Stylist
+### 👔 [AI Wardrobe Stylist](https://github.com/LamarSoftDev/ai-wardrobe-stylist)
 AI-powered recommendation platform built with Python, Streamlit, and SQLite.
 
 ### 📊 Inventory Analytics Engine
@@ -78,6 +84,6 @@ AWS • Google Cloud • Azure Entra • Active Directory • LDAP
 
 📍 Statesboro, Georgia
 
-💼 LinkedIn: linkedin.com/in/lamarjr11
+💼 LinkedIn: [linkedin.com/in/lamarjr11](https://linkedin.com/in/lamarjr11)
 
 📧 lamar.softdev@gmail.com
