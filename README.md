@@ -1,23 +1,22 @@
 # 👋 Hi, I'm Greg Lamar
 
-Software Engineer • IT Support Specialist • Founder of Lamar's Tech Repair & Services
+Software Engineer • Systems & Infrastructure Specialist • Founder of Lamar's Tech Repair & Services
 
-Based in Statesboro, Georgia, I build software solutions, enterprise infrastructure, automation tools, and self-hosted systems.
+Based in Statesboro, Georgia, I build full-stack applications, desktop automation utilities, enterprise infrastructure, and self-hosted systems.
 
 ---
 
 ## About Me
 
-I'm a Software Engineering graduate student with experience in:
+I'm a Mechanical Engineering senior in the Accelerated Bachelor's to Master's (ABM) Software Engineering program at Georgia Southern University, currently supporting campus enterprise applications as an IT Services Student Assistant.
 
-- Software Development
-- Linux Administration
-- Enterprise Infrastructure
-- DevOps & Automation
-- IT Support Operations
-- Virtualization & Containerization
+I focus on bridging software engineering with real-world IT operations across:
 
-I enjoy designing solutions that combine software engineering with real-world IT operations.
+- Full-Stack & Desktop Software Development
+- Linux & Windows Server Administration
+- Virtualization & Containerization (Docker, KVM/libvirt)
+- DevOps, Observability & Automation
+- Enterprise Identity & Networking
 
 ---
 
@@ -26,64 +25,52 @@ I enjoy designing solutions that combine software engineering with real-world IT
 ### 🎫 [Live Ticket Viewer](https://github.com/LamarSoftDev/live-ticket-viewer)
 Real-time ServiceNow support ticket queue dashboard built with Python, Flask, Waitress, and asynchronous JavaScript polling for zero-reload status and priority tracking.
 
-### ⚽ [FootStat Pro](https://github.com/LamarSoftDev/footstat-pro)
-Full-stack football analytics and scouting platform with AI-powered player evaluation.
-
-### 🖥 [Enterprise Home Lab Platform](https://github.com/LamarSoftDev/enterprise-homelab-infrastructure)
-Self-hosted infrastructure featuring Docker, Grafana, Prometheus, Gitea, Authentik, and automated monitoring.
-
 ### ⚙️ [PC Automation Command Center](https://github.com/LamarSoftDev/pc-automation-command-center)
-Multi-threaded Java Swing desktop GUI orchestrating modular Python system-health and automation scripts into a standalone executable.
+Multi-threaded Java Swing desktop GUI orchestrating modular Python system-health and directory-automation scripts, packaged as a standalone native executable with `jpackage`.
 
-### 🔒 Linux Security Lab
-Enterprise Linux and Windows Server environment for security testing, observability, and systems administration.
+### 🧮 [Scientific Calculator](https://github.com/LamarSoftDev/scientific-calculator)
+Modular Python scientific calculator separating the core math operations engine from its command-line interface, backed by automated unit tests (`v1.0.0-cli`, with a GUI release in active development).
+
+### ⚽ [FootStat Pro](https://github.com/LamarSoftDev/footstat-pro)
+Containerized football analytics and player scouting platform powered by Python, Binary Search Tree ranking pipelines, and Google Gemini AI evaluation.
+
+### 🖥 [Enterprise Home Lab Infrastructure](https://github.com/LamarSoftDev/enterprise-homelab-infrastructure)
+Multi-node self-hosted infrastructure running Docker, Nginx Proxy Manager, Authentik SSO, Gitea, Pi-hole, Tailscale subnet routing, and Prometheus/Grafana monitoring.
 
 ### 👔 [AI Wardrobe Stylist](https://github.com/LamarSoftDev/ai-wardrobe-stylist)
-AI-powered recommendation platform built with Python, Streamlit, and SQLite.
+Full-stack outfit recommendation and garment tagging platform built with Python, Streamlit, SQLite, and heuristic color-matching logic.
 
-### 📊 Inventory Analytics Engine
-Custom inventory reporting and analytics solution using Python and MySQL.
+### 🤖 Autonomous Recycling Excavator (Capstone)
+Computer vision and embedded control software running on an NVIDIA Jetson Nano, integrating YOLO object detection with Python-to-Arduino servo actuation.
 
 ---
 
 ## Technologies
 
-**Languages**
+**Languages:** Python • Java • SQL • JavaScript • HTML/CSS • Bash • PowerShell • SwiftUI
 
-Python • Java • JavaScript • C# • C++ • SQL • Bash • PowerShell
+**Frameworks & Tools:** Flask • Streamlit • Java Swing • Pytest • Git • GitHub Actions
 
-**Infrastructure**
+**Infrastructure & Virtualization:** Linux (Ubuntu) • Windows Server (AD/LDAP) • Docker • Portainer • KVM/libvirt • Nginx Proxy Manager • Tailscale • Pi-hole
 
-Linux • Docker • Portainer • Nginx • Tailscale • Pi-hole
-
-**Monitoring**
-
-Grafana • Prometheus • Uptime Kuma
-
-**Databases**
-
-MariaDB • MySQL • SQLite
-
-**Cloud & Identity**
-
-AWS • Google Cloud • Azure Entra • Active Directory • LDAP
+**Observability & Databases:** Prometheus • Grafana • Uptime Kuma • MariaDB • MySQL • SQLite
 
 ---
 
-## Certifications
+## Certifications & Training
 
 - Microsoft IT Support Professional Certificate
 - Microsoft Cybersecurity Professional Certificate
 - IBM Full Stack Developer Certificate
 - PCEP – Certified Associate in Python Programming
 - Oracle Certified Professional Certification
+- Jamf 100 Course (Apple Device Management)
+- Samsung Mobile Repair Essentials
 
 ---
 
 ## Connect
 
-📍 Statesboro, Georgia
-
-💼 LinkedIn: [linkedin.com/in/lamarjr11](https://linkedin.com/in/lamarjr11)
-
+📍 Statesboro, Georgia  
+💼 LinkedIn: [linkedin.com/in/lamarjr11](https://linkedin.com/in/lamarjr11)  
 📧 lamar.softdev@gmail.com
